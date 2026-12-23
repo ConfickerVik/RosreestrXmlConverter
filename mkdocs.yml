@@ -1,0 +1,49 @@
+site_name: RosreestrXmlConverter
+site_description: >
+  Документация сервиса конвертации XML-документов Росреестра в PDF
+  с автоматическим распознаванием капчи.
+site_author: RosreestrXmlConverter
+
+repo_name: RosreestrXmlConverter
+
+theme:
+  name: material
+  language: ru
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Переключить на тёмную тему
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Переключить на светлую тему
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - toc.integrate
+    - content.code.copy
+
+nav:
+  - Главная: index.md
+  - Обзор проекта: overview.md
+  - Установка и запуск: installation.md
+  - Справочник API: api.md
+  - Примеры использования: usage.md
+  - Модель распознавания капчи: captcha-model.md
+  - Развертывание (Docker): deployment.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+plugins:
+  - search
